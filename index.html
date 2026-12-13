@@ -1,1 +1,105 @@
-https://www.meta.ai/share/a/032485a1-02f3-4e37-8e5e-b3120f3a825d
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dhima-transport.com - Transport de matériaux de construction</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;margin:0;background:#fff;color:#111}
+header{background:#111;color:#fff;padding:16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-weight:900;font-size:22px;color:#ff7a00;line-height:1.1}
+.logo small{color:#fff;font-size:12px}
+button{cursor:pointer;border:0;border-radius:10px;padding:12px 18px;font-weight:700;font-size:15px}
+.orange{background:#ff7a00;color:#fff}
+.white{background:#fff;color:#111}
+.green{background:#25D366;color:#fff}
+.hero{background:#ff7a00;color:#fff;padding:36px 20px;text-align:center}
+.hero h1{font-size:34px;margin:10px 0}
+.hero p{font-size:17px}
+.card{border:1px solid #eee;border-radius:14px;padding:18px;margin:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.hero h1{font-size:28px}}
+a{color:#d95f00;font-weight:700;text-decoration:none}
+input{width:100%;padding:12px;margin:6px 0;border:1px solid #ddd;border-radius:10px;font-size:15px}
+footer{background:#111;color:#fff;padding:20px;text-align:center;line-height:1.7}
+.badge{display:inline-block;background:rgba(255,255,255,.25);padding:6px 12px;border-radius:20px;margin:4px;font-weight:700}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">DHIMA TRANSPORT<br><small>Dhima-transport.com</small></div>
+<div>
+<button onclick="setLang('fr')">FR</button>
+<button onclick="setLang('ar')">عربي</button>
+<a href="tel:+212660506906"><button class="orange">📞 Appeler</button></a>
+</div>
+</header>
+
+<div class="hero">
+<h1 id="t1">Transport de matériaux de construction</h1>
+<p id="t2">Sable, gravier, ciment, briques, pierres - Livraison rapide et fiable à El Kelaa des Sraghna, Marrakech et partout au Maroc</p>
+<span class="badge">Rapide</span>
+<span class="badge">Fiable</span>
+<span class="badge">Prix juste</span>
+<br><br>
+<a href="https://wa.me/212660506906?text=Bonjour%20Dhima%20Transport%2C%20je%20veux%20un%20devis"><button class="green">💬 WhatsApp - Demander un devis</button></a>
+</div>
+
+<div class="grid">
+<div class="card"><h3>🚛 Sable et Gravier</h3><p>Livraison pour chantiers et construction</p></div>
+<div class="card"><h3>🧱 Ciment et Briques</h3><p>Transport sécurisé</p></div>
+<div class="card"><h3>🪨 Pierres et Remblai</h3><p>Pour tous vos travaux</p></div>
+<div class="card"><h3>🏗️ Transport pour chantiers</h3><p>Respect des délais</p></div>
+</div>
+
+<div class="card">
+<h2>Zones desservies</h2>
+<p>El Kelaa des Sraghna - Marrakech - Ben Guerir - Demnate - Sidi Rahal et environs</p>
+<p>قلعة السراغنة - مراكش - بن جرير - دمنات - سيدي رحال</p>
+</div>
+
+<div class="card">
+<h2>Contact</h2>
+<p>📞 <a href="tel:+212660506906">+212 660-506906</a> - Principal</p>
+<p>📞 <a href="tel:+212661803625">+212 661-803625</a></p>
+<p>📞 <a href="tel:+212662873223">+212 662-873223</a></p>
+<p>💬 <a href="https://wa.me/212660506906">WhatsApp : +212 660-506906</a></p>
+<p>📘 <a href="https://www.facebook.com/share/1ENgEQmjJg/">Suivez-nous sur Facebook - Dhima Transport</a></p>
+</div>
+
+<div class="card">
+<h2>Demander un devis / اطلب عرض سعر</h2>
+<form onsubmit="sendWA(event)">
+<input id="nom" placeholder="Nom / الاسم" required>
+<input id="tel" placeholder="Téléphone / الهاتف" required>
+<input id="mat" placeholder="Matériau : sable, gravier, ciment...">
+<input id="qte" placeholder="Quantité / الكمية">
+<input id="lieu" placeholder="Lieu de livraison">
+<button class="orange" type="submit">Envoyer sur WhatsApp</button>
+</form>
+</div>
+
+<footer>
+DHIMA TRANSPORT - Dhima-transport.com<br>
+Transport de matériaux de construction<br>
++212 660-506906 - +212 661-803625 - +212 662-873223<br>
+© 2026 Dhima Transport
+</footer>
+
+<script>
+function setLang(l){
+if(l==='ar'){
+document.body.dir='rtl';
+document.getElementById('t1').innerText='نقل مواد البناء';
+document.getElementById('t2').innerText='رمل، حصى، إسمنت، آجور، حجارة - توصيل سريع وموثوق في قلعة السراغنة، مراكش وجميع أنحاء المغرب';
+}else{location.reload();}
+}
+function sendWA(e){
+e.preventDefault();
+var m='Bonjour Dhima Transport, je veux un devis. Nom: '+document.getElementById('nom').value+', Tel: '+document.getElementById('tel').value+', Materiau: '+document.getElementById('mat').value+', Quantite: '+document.getElementById('qte').value+', Lieu: '+document.getElementById('lieu').value;
+window.open('https://wa.me/212660506906?text='+encodeURIComponent(m));
+}
+</script>
+</body>
+</html>
